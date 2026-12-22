@@ -1,6 +1,4 @@
-# Hexmoss
-
-Hexmoss is the organization behind the Meridian Wayland desktop for Linux, its Rust toolkit crates, and standalone Linux desktop applications. Meridian combines a Vulkan compositor, shell, login and lock screens, keyring, portals, settings, and GUI toolkit so windows, shadows, glass surfaces, and motion behave consistently across the session.
+Hexmoss builds the Meridian Wayland desktop for Linux, its Rust toolkit crates, and standalone desktop applications. Meridian combines a Vulkan compositor, shell, login and lock screens, keyring, portals, settings, and GUI toolkit so windows, shadows, glass surfaces, and motion behave consistently across the session.
 
 ## Repositories
 
